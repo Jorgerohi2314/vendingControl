@@ -1,0 +1,817 @@
+{
+  "generatedAt": "2026-11-21T11:40:08.690Z",
+  "source": "ALMENDRAS.xlsx",
+  "places": [
+    {
+      "key": "BAR JUANI",
+      "zona": "ALMUÑECAR",
+      "nombre": "BAR JUANI",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "VISTA VERDE",
+      "zona": "ALMUÑECAR",
+      "nombre": "VISTA VERDE",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "EL ANCLA",
+      "zona": "CALAHONDA",
+      "nombre": "EL ANCLA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "PUENTECILLO",
+      "zona": "CALETA",
+      "nombre": "PUENTECILLO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "TURRITO",
+      "zona": "CALETA",
+      "nombre": "TURRITO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "EL LLANO",
+      "zona": "CARCHUNA",
+      "nombre": "EL LLANO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CAMPING",
+      "zona": "CAST. BAÑOS",
+      "nombre": "CAMPING",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "PRECISO CASTELL",
+      "zona": "CASTELL",
+      "nombre": "PRECISO CASTELL",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "MESON ARCOS",
+      "zona": "HERRADURA",
+      "nombre": "MESON ARCOS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "SAL Y LIMON",
+      "zona": "HERRADURA",
+      "nombre": "SAL Y LIMON",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "ALMOGUERA",
+      "zona": "MOTRIL",
+      "nombre": "ALMOGUERA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "ANTEQUERA",
+      "zona": "MOTRIL",
+      "nombre": "ANTEQUERA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "BAR MARIO",
+      "zona": "MOTRIL",
+      "nombre": "BAR MARIO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "BAR RESTABAL",
+      "zona": "MOTRIL",
+      "nombre": "BAR RESTABAL",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CANDELON",
+      "zona": "MOTRIL",
+      "nombre": "CANDELON",
+      "contacto": "DUEÑO ANTONIO",
+      "notas": "",
+      "frecuenciaDefault": 15
+    },
+    {
+      "key": "CARBONERIA",
+      "zona": "MOTRIL",
+      "nombre": "CARBONERIA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CASA RIVAS",
+      "zona": "MOTRIL",
+      "nombre": "CASA RIVAS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CERRILLO",
+      "zona": "MOTRIL",
+      "nombre": "CERRILLO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CORONA JIM",
+      "zona": "MOTRIL",
+      "nombre": "CORONA JIM",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "DUMY",
+      "zona": "MOTRIL",
+      "nombre": "DUMY",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 35
+    },
+    {
+      "key": "ESQUINA 13",
+      "zona": "MOTRIL",
+      "nombre": "ESQUINA 13",
+      "contacto": "El del bigote chema",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "ESTACION",
+      "zona": "MOTRIL",
+      "nombre": "ESTACION",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "KOKI",
+      "zona": "MOTRIL",
+      "nombre": "KOKI",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "LA GAMBA",
+      "zona": "MOTRIL",
+      "nombre": "LA GAMBA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "LA NUBE",
+      "zona": "MOTRIL",
+      "nombre": "LA NUBE",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "LA RUEDA",
+      "zona": "MOTRIL",
+      "nombre": "LA RUEDA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "LA YUCA",
+      "zona": "MOTRIL",
+      "nombre": "LA YUCA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 30
+    },
+    {
+      "key": "LAS CANAS",
+      "zona": "MOTRIL",
+      "nombre": "LAS CAÑAS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "MEJIAS",
+      "zona": "MOTRIL",
+      "nombre": "MEJIAS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "OSTERIA",
+      "zona": "MOTRIL",
+      "nombre": "OSTERIA",
+      "contacto": "CAMARERO GUILLE",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "RINCON POSTA",
+      "zona": "MOTRIL",
+      "nombre": "RINCON POSTA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "SABOR ANDALUZ",
+      "zona": "MOTRIL",
+      "nombre": "SABOR ANDALUZ",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 25
+    },
+    {
+      "key": "TAB. MARJALILLO",
+      "zona": "MOTRIL",
+      "nombre": "TAB. MARJALILLO",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "TOMATINA",
+      "zona": "MOTRIL",
+      "nombre": "TOMATINA",
+      "contacto": "CAMARERO ANGEL",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "TREVELEZ",
+      "zona": "MOTRIL",
+      "nombre": "TREVELEZ",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "PRECISO PUNTALON",
+      "zona": "PUNTALÓN",
+      "nombre": "PRECISO PUNTALON",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "CARREFOUR",
+      "zona": "SALOBREÑA",
+      "nombre": "CARREFOUR",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "DEHESA",
+      "zona": "SALOBREÑA",
+      "nombre": "DEHESA",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "ALIVE",
+      "zona": "TORRENUEVA",
+      "nombre": "ALIVE",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "MAR DE TAPAS",
+      "zona": "TORRENUEVA",
+      "nombre": "MAR DE TAPAS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    },
+    {
+      "key": "COMOTRANS",
+      "zona": "",
+      "nombre": "COMOTRANS",
+      "contacto": "",
+      "notas": "",
+      "frecuenciaDefault": 20
+    }
+  ],
+  "visits": [
+    {
+      "placeKey": "DUMY",
+      "fecha": "2026-10-16",
+      "recaudacion": null,
+      "comision": null,
+      "neta": null,
+      "frecuencia": 35,
+      "proxima": "2026-11-20",
+      "recaudado": 0,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "SABOR ANDALUZ",
+      "fecha": "2026-10-16",
+      "recaudacion": null,
+      "comision": null,
+      "neta": null,
+      "frecuencia": 20,
+      "proxima": "2026-11-05",
+      "recaudado": 0,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CARBONERIA",
+      "fecha": "2026-10-19",
+      "recaudacion": 60,
+      "comision": 18,
+      "neta": 42,
+      "frecuencia": 20,
+      "proxima": "2026-11-08",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": "TODO OK"
+    },
+    {
+      "placeKey": "ALMOGUERA",
+      "fecha": "2026-10-19",
+      "recaudacion": null,
+      "comision": null,
+      "neta": null,
+      "frecuencia": 20,
+      "proxima": "2026-11-08",
+      "recaudado": 0,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CANDELON",
+      "fecha": "2026-10-19",
+      "recaudacion": 63.77,
+      "comision": 20,
+      "neta": 43.77,
+      "frecuencia": 15,
+      "proxima": "2026-11-03",
+      "recaudado": 1,
+      "comisionManual": true,
+      "netaManual": false,
+      "notas": "+ 1 AL LOCAL POR ROMPER 1 COPA"
+    },
+    {
+      "placeKey": "LA YUCA",
+      "fecha": "2026-10-21",
+      "recaudacion": 39,
+      "comision": 12,
+      "neta": 27,
+      "frecuencia": 30,
+      "proxima": "2026-11-20",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "ESTACION",
+      "fecha": "2026-10-23",
+      "recaudacion": 59,
+      "comision": 18,
+      "neta": 41,
+      "frecuencia": 20,
+      "proxima": "2026-11-12",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "LAS CANAS",
+      "fecha": "2026-10-23",
+      "recaudacion": 62,
+      "comision": 18,
+      "neta": 44,
+      "frecuencia": 20,
+      "proxima": "2026-11-12",
+      "recaudado": 1,
+      "comisionManual": true,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CASA RIVAS",
+      "fecha": "2026-10-29",
+      "recaudacion": 70,
+      "comision": 21,
+      "neta": 49,
+      "frecuencia": 20,
+      "proxima": "2026-11-18",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "OSTERIA",
+      "fecha": "2026-10-29",
+      "recaudacion": 51,
+      "comision": 15,
+      "neta": 36,
+      "frecuencia": 20,
+      "proxima": "2026-11-18",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "TOMATINA",
+      "fecha": "2026-10-29",
+      "recaudacion": 60,
+      "comision": 18,
+      "neta": 42,
+      "frecuencia": 20,
+      "proxima": "2026-11-18",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "RINCON POSTA",
+      "fecha": "2026-10-30",
+      "recaudacion": 50,
+      "comision": 15,
+      "neta": 35,
+      "frecuencia": 20,
+      "proxima": "2026-11-19",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CANDELON",
+      "fecha": "2026-11-01",
+      "recaudacion": 67,
+      "comision": 20,
+      "neta": 47,
+      "frecuencia": 15,
+      "proxima": "2026-11-16",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": "CUIDADO CON LA CERRADURA"
+    },
+    {
+      "placeKey": "CARBONERIA",
+      "fecha": "2026-11-02",
+      "recaudacion": 58,
+      "comision": 17,
+      "neta": 41,
+      "frecuencia": 15,
+      "proxima": "2026-11-17",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": "vacaciones vuelven 17 noviembre"
+    },
+    {
+      "placeKey": "EL LLANO",
+      "fecha": "2026-11-03",
+      "recaudacion": 53,
+      "comision": 16,
+      "neta": 37,
+      "frecuencia": 20,
+      "proxima": "2026-11-23",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "EL ANCLA",
+      "fecha": "2026-11-03",
+      "recaudacion": 93,
+      "comision": 28,
+      "neta": 65,
+      "frecuencia": 20,
+      "proxima": "2026-11-23",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "BAR RESTABAL",
+      "fecha": "2026-11-06",
+      "recaudacion": 41,
+      "comision": 12,
+      "neta": 29,
+      "frecuencia": 20,
+      "proxima": "2026-11-26",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "LA RUEDA",
+      "fecha": "2026-11-07",
+      "recaudacion": 64,
+      "comision": 19,
+      "neta": 45,
+      "frecuencia": 20,
+      "proxima": "2026-11-27",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CERRILLO",
+      "fecha": "2026-11-07",
+      "recaudacion": 60,
+      "comision": 18,
+      "neta": 42,
+      "frecuencia": 20,
+      "proxima": "2026-11-27",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "KOKI",
+      "fecha": "2026-11-07",
+      "recaudacion": null,
+      "comision": null,
+      "neta": null,
+      "frecuencia": 20,
+      "proxima": "2026-11-27",
+      "recaudado": 0,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": "LLENADO SIN RECAUDAR"
+    },
+    {
+      "placeKey": "PRECISO CASTELL",
+      "fecha": "2026-11-09",
+      "recaudacion": 54,
+      "comision": 16,
+      "neta": 38,
+      "frecuencia": 20,
+      "proxima": "2026-11-29",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CAMPING",
+      "fecha": "2026-11-09",
+      "recaudacion": 50,
+      "comision": 15,
+      "neta": 35,
+      "frecuencia": 20,
+      "proxima": "2026-11-29",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "PRECISO PUNTALON",
+      "fecha": "2026-11-09",
+      "recaudacion": null,
+      "comision": null,
+      "neta": null,
+      "frecuencia": 20,
+      "proxima": "2026-11-29",
+      "recaudado": 0,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": "LLENADO SIN RECAUDAR"
+    },
+    {
+      "placeKey": "TAB. MARJALILLO",
+      "fecha": "2026-11-13",
+      "recaudacion": 64,
+      "comision": 19,
+      "neta": 45,
+      "frecuencia": 20,
+      "proxima": "2026-12-03",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "SABOR ANDALUZ",
+      "fecha": "2026-11-13",
+      "recaudacion": 55,
+      "comision": 16,
+      "neta": 39,
+      "frecuencia": 25,
+      "proxima": "2026-12-08",
+      "recaudado": 1,
+      "comisionManual": true,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "LAS CANAS",
+      "fecha": "2026-11-13",
+      "recaudacion": 52,
+      "comision": 15,
+      "neta": 37,
+      "frecuencia": 20,
+      "proxima": "2026-12-03",
+      "recaudado": 1,
+      "comisionManual": true,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "VISTA VERDE",
+      "fecha": "2026-11-14",
+      "recaudacion": 60,
+      "comision": 18,
+      "neta": 42,
+      "frecuencia": 20,
+      "proxima": "2026-12-04",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "BAR JUANI",
+      "fecha": "2026-11-14",
+      "recaudacion": 30,
+      "comision": 9,
+      "neta": 21,
+      "frecuencia": 20,
+      "proxima": "2026-12-04",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "MESON ARCOS",
+      "fecha": "2026-11-14",
+      "recaudacion": 84,
+      "comision": 25,
+      "neta": 59,
+      "frecuencia": 20,
+      "proxima": "2026-12-04",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "SAL Y LIMON",
+      "fecha": "2026-11-14",
+      "recaudacion": 64,
+      "comision": 19,
+      "neta": 45,
+      "frecuencia": 20,
+      "proxima": "2026-12-04",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "TURRITO",
+      "fecha": "2026-11-14",
+      "recaudacion": 65,
+      "comision": 19,
+      "neta": 46,
+      "frecuencia": 20,
+      "proxima": "2026-12-04",
+      "recaudado": 1,
+      "comisionManual": true,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "ESTACION",
+      "fecha": "2026-11-19",
+      "recaudacion": 64,
+      "comision": 19,
+      "neta": 45,
+      "frecuencia": 20,
+      "proxima": "2026-12-09",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "ESQUINA 13",
+      "fecha": "2026-11-20",
+      "recaudacion": 30,
+      "comision": 9,
+      "neta": 21,
+      "frecuencia": 20,
+      "proxima": "2026-12-10",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "DUMY",
+      "fecha": "2026-11-20",
+      "recaudacion": 51,
+      "comision": 15,
+      "neta": 36,
+      "frecuencia": 30,
+      "proxima": "2026-12-20",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "CARREFOUR",
+      "fecha": "2026-11-20",
+      "recaudacion": 61,
+      "comision": 18,
+      "neta": 43,
+      "frecuencia": 20,
+      "proxima": "2026-12-10",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "ALIVE",
+      "fecha": "2026-11-20",
+      "recaudacion": 54,
+      "comision": 16,
+      "neta": 38,
+      "frecuencia": 20,
+      "proxima": "2026-12-10",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    },
+    {
+      "placeKey": "EL LLANO",
+      "fecha": "2026-11-20",
+      "recaudacion": 60,
+      "comision": 18,
+      "neta": 42,
+      "frecuencia": 20,
+      "proxima": "2026-12-10",
+      "recaudado": 1,
+      "comisionManual": false,
+      "netaManual": false,
+      "notas": ""
+    }
+  ]
+}
